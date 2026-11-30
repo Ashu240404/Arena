@@ -58,3 +58,4 @@ npm run build
 - Game cover art in `public/assets/games/` belongs to the game publishers and is used for this class project only. Delete that folder (or swap the images) if you publish the repo publicly; games without a cover fall back to a coloured card with initials.
 - Wins/losses and ranking scores are demo values.
 "# Arena" 
+"# updated_Arena" 
