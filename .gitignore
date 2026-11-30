@@ -4,3 +4,6 @@ dist
 .env.local
 .DS_Store
 *.log
+
+# stray nested copy from unzipping
+/arena-react/
